@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Recipe Book</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <header>
+    <h1>Recipe Book</h1>
+  </header>
+
+  <main>
+    <section>
+      <h2>Add New Recipe</h2>
+
+      <form id="recipe-form">
+        <label for="name">Recipe Name</label>
+        <input id="name" type="text" minlength="2" maxlength="50" required placeholder="e.g. Lentil Soup">
+
+        <div class="row">
+          <div>
+            <label for="category">Category</label>
+            <select id="category">
+              <option>Breakfast</option>
+              <option>Main Course</option>
+              <option>Soup</option>
+              <option>Salad</option>
+              <option>Dessert</option>
+              <option>Drink</option>
+            </select>
+          </div>
+
+          <div>
+            <label for="duration">Duration (min)</label>
+            <input id="duration" type="number" min="1" max="600" value="20" required>
+          </div>
+
+          <div>
+            <label for="difficulty">Difficulty</label>
+            <select id="difficulty">
+              <option>Easy</option>
+              <option>Medium</option>
+              <option>Hard</option>
+            </select>
+          </div>
+        </div>
+
+        <label for="ingredients">Ingredients (comma separated)</label>
+        <textarea id="ingredients" rows="2" required placeholder="Flour, milk, egg, sugar"></textarea>
+
+        <button type="submit">Add Recipe</button>
+      </form>
+    </section>
+
+    <section>
+      <h2>Recipes (<span id="recipe-count">0</span>)</h2>
+      <ul id="recipe-list"></ul>
+      <p id="empty-message">No recipes yet. Add your first one above.</p>
+    </section>
+  </main>
+
+  <footer>
+    <p>Your recipes are stored in this browser.</p>
+  </footer>
+</body>
+</html>
