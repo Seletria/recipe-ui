@@ -1,0 +1,170 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, "Segoe UI", Arial, sans-serif;
+  background: #f7f4ef;
+  color: #2b2b2b;
+  line-height: 1.5;
+}
+
+header {
+  padding: 20px;
+  background: #ffffff;
+  border-bottom: 1px solid #e5e0d8;
+}
+
+header h1 {
+  max-width: 800px;
+  margin: 0 auto;
+  font-size: 1.4rem;
+}
+
+main {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+section {
+  margin-bottom: 20px;
+  padding: 20px;
+  background: #ffffff;
+  border: 1px solid #e5e0d8;
+  border-radius: 10px;
+}
+
+h2 {
+  margin: 0 0 16px;
+  font-size: 1.1rem;
+}
+
+label {
+  display: block;
+  margin: 12px 0 4px;
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+
+input,
+select,
+textarea {
+  width: 100%;
+  padding: 10px;
+  font: inherit;
+  border: 1px solid #cfc8be;
+  border-radius: 6px;
+  background: #fff;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+  outline: 2px solid #e3a58f;
+  border-color: #d9532b;
+}
+
+textarea {
+  resize: vertical;
+}
+
+button {
+  margin-top: 16px;
+  padding: 10px 18px;
+  font: inherit;
+  font-weight: 600;
+  color: #ffffff;
+  background: #d9532b;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #b8421f;
+}
+
+.row {
+  display: flex;
+  gap: 12px;
+}
+
+.row > div {
+  flex: 1;
+}
+
+ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.recipe {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 16px;
+  padding: 14px 0;
+  border-bottom: 1px solid #eee7df;
+}
+
+.recipe:last-child {
+  border-bottom: none;
+}
+
+.recipe h3 {
+  margin: 0;
+  font-size: 1rem;
+}
+
+.meta {
+  margin: 2px 0;
+  font-size: 0.85rem;
+  color: #7a7269;
+}
+
+.ingredients {
+  margin: 4px 0 0;
+  font-size: 0.88rem;
+  color: #5f5750;
+}
+
+.delete-btn {
+  flex-shrink: 0;
+  margin-top: 0;
+  padding: 6px 12px;
+  font-size: 0.85rem;
+  color: #a33527;
+  background: #ffffff;
+  border: 1px solid #e3b8b0;
+}
+
+.delete-btn:hover {
+  background: #fdecea;
+}
+
+#empty-message {
+  margin: 0;
+  color: #7a7269;
+}
+
+footer {
+  padding: 0 20px 30px;
+  text-align: center;
+  font-size: 0.85rem;
+  color: #7a7269;
+}
+
+/* Mobile view */
+@media (max-width: 520px) {
+  .row {
+    flex-direction: column;
+    gap: 0;
+  }
+
+  .recipe {
+    flex-direction: column;
+  }
+}
